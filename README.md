@@ -1,14 +1,59 @@
-# Svelte - Todo Application
-Implemented todo application using svelte and typescript. 
+# SvelteKit Todo App
 
-### Features
+A small frontend app built with **SvelteKit**, **TypeScript**, and **Tailwind CSS**.  
+It shows basic routing, dynamic routes, and a simple todo list UI.
 
-- Implement dynamic routing.
-- View Todo list on /todo routes.
-- Mark as Done Todos.
 
-### Run the Project
+## Features
+
+- Home, About, and Todo pages
+- Dynamic route for todo details (`/todo/:id`)
+- Shared layout with navigation
+- Tailwind CSS styling
+- TypeScript support
+
+## Routes
+
+- `/` → Home
+- `/about` → About page
+- `/todo` → Todo list
+- `/todo/:id` → Todo details (dynamic)
+
+## Project Structure
 
 ```
-npm run dev -- --open
+
+src/
+├── app.css
+└── routes/
+├── +layout.svelte
+├── +page.svelte
+├── about/+page.svelte
+└── todo/
+├── +page.svelte
+└── [id]/
+├── +page.ts
+└── +page.svelte
+
+````
+
+## Setup
+
+1. Install dependencies
+```bash
+npm install
+````
+
+2. Run the app
+
+```bash
+npm run dev
 ```
+
+Open `http://localhost:5173`
+
+## Notes
+
+* Todos are stored only in memory (no backend).
+* Page refresh will reset the list.
+* This project is for learning frontend routing and structure.
