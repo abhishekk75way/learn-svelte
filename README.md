@@ -1,4 +1,4 @@
-# SvelteKit Todo App 
+# SvelteKit Todo App
 
 A small frontend app built with **SvelteKit**, **TypeScript**, and **Tailwind CSS**.  
 It shows basic routing, dynamic routes, and a simple todo list UI.
@@ -7,7 +7,7 @@ It shows basic routing, dynamic routes, and a simple todo list UI.
 ## Features
 
 - Home, About, and Todo pages
-- Dynamic route for todo details
+- Dynamic route for todo details (`/todo/:id`)
 - Shared layout with navigation
 - Tailwind CSS styling
 - TypeScript support
